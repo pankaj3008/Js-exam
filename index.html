@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product CRUD Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Management</h1>
+    <div class="filter-container">
+        <input type="text" id="search" placeholder="Search by name">
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Men's">Men's</option>
+            <option value="Women's">Women's</option>
+        </select>
+        <select id="priceSort">
+            <option value="">Sort by Price</option>
+            <option value="low">Low to High</option>
+            <option value="high">High to Low</option>
+        </select>
+    </div>
+
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Product Name" required>
+        <input type="number" id="price" placeholder="Price" required>
+        <select id="catagory">
+            <option value="">Select Category</option>
+            <option value="Men's">Men's</option>
+            <option value="Women's">Women's</option>
+        </select>
+        <input type="file" id="img">
+        <input type="hidden" id="editno">
+        <input type="button" id="submit" value="Add Product" onclick="addProduct()">
+    </div>
+
+    
+
+    <div id="res"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
